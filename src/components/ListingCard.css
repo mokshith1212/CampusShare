@@ -1,0 +1,331 @@
+.card {
+  background-color: var(--bg-paper);
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  transition:
+    transform 170ms var(--ease-ui),
+    border-color 170ms var(--ease-ui);
+  display: flex;
+  flex-direction: column;
+}
+
+.card:hover {
+  transform: translateY(-2px);
+  border-color: var(--border-strong);
+}
+
+.card__link-wrap {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+/* Physical Resource Card: Emphasizes candid photography & object condition */
+.card--resource {
+  border-bottom: 2px solid var(--terracotta);
+}
+
+.card__media {
+  position: relative;
+  aspect-ratio: 4 / 3;
+  background-color: var(--bg-linen);
+  overflow: hidden;
+  border-bottom: 1px solid var(--border-hairline);
+}
+
+.card__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 360ms var(--ease-ui);
+}
+
+.card--resource:hover .card__media img {
+  transform: scale(1.018);
+}
+
+.card__bookmark {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  width: 30px;
+  height: 30px;
+  border-radius: var(--radius-sm);
+  background-color: rgba(255, 254, 250, 0.92);
+  border: 1px solid var(--border-hairline);
+  color: var(--ink-secondary);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition:
+    background-color 140ms var(--ease-ui),
+    color 140ms var(--ease-ui),
+    border-color 140ms var(--ease-ui),
+    transform 90ms var(--ease-ui);
+}
+
+.card__bookmark:active {
+  transform: scale(0.92);
+}
+
+.card__bookmark:hover {
+  background-color: var(--bg-paper);
+  border-color: var(--ink-muted);
+  color: var(--ink-primary);
+}
+
+.card__bookmark.is-saved {
+  color: var(--terracotta-hover);
+  border-color: var(--terracotta-border);
+  background-color: var(--terracotta-tint);
+}
+
+.card__bookmark--inline {
+  position: static;
+  width: 28px;
+  height: 28px;
+  background-color: transparent;
+}
+
+.card__body {
+  padding: 16px 18px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  flex: 1;
+}
+
+.card__meta-line {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 12px;
+}
+
+.card__type-note {
+  color: var(--terracotta-hover);
+  font-weight: 600;
+}
+
+.card__status-text {
+  font-weight: 600;
+  font-size: 12px;
+}
+
+.card__status-text.is-ok {
+  color: var(--forest);
+}
+
+.card__status-text.is-busy {
+  color: var(--status-amber);
+}
+
+.card__title {
+  font-family: var(--font-serif);
+  font-size: 1.15rem;
+  font-weight: 500;
+  line-height: 1.28;
+  letter-spacing: -0.01em;
+  margin: 0;
+  color: var(--ink-primary);
+}
+
+.card__desc {
+  margin: 0;
+  font-size: 13.5px;
+  line-height: 1.55;
+  color: var(--ink-secondary);
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.card__specs {
+  margin-top: auto;
+  padding-top: 10px;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  font-size: 12.5px;
+  color: var(--ink-muted);
+}
+
+.spec-sep {
+  color: var(--border-strong);
+}
+
+/* Peer Skill Card: Emphasizes person & expertise */
+.card--skill {
+  border-left: 3px solid var(--sage);
+}
+
+.skill-card__person-head {
+  padding: 14px 18px 12px;
+  background-color: var(--sage-tint);
+  border-bottom: 1px solid var(--sage-border);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.skill-card__head-right {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-shrink: 0;
+}
+
+.skill-card__duration {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  color: var(--forest);
+  font-weight: 500;
+}
+
+.card__body--skill {
+  padding: 16px 18px 14px;
+}
+
+.skill-card__subject {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--forest);
+}
+
+.card__title--skill {
+  font-size: 1.18rem;
+}
+
+.skill-card__topics {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: auto;
+  padding-top: 6px;
+}
+
+.topic-chip {
+  font-size: 12px;
+  color: var(--ink-secondary);
+  background-color: var(--bg-canvas);
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-sm);
+  padding: 2px 8px;
+}
+
+.skill-card__meta-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 12.5px;
+  color: var(--ink-secondary);
+  min-width: 0;
+}
+
+.skill-card__meta-item span {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.skill-card__cta-hint,
+.card__action-hint {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--forest);
+  flex-shrink: 0;
+  transition: transform 140ms var(--ease-ui);
+}
+
+.card:hover .skill-card__cta-hint,
+.card:hover .card__action-hint {
+  transform: translateX(2px);
+}
+
+/* Shared Footer */
+.card__footer {
+  padding: 11px 18px;
+  border-top: 1px solid var(--border-hairline);
+  background-color: var(--bg-canvas);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.card__footer--skill {
+  background-color: var(--bg-paper);
+}
+
+.card__owner {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  min-width: 0;
+}
+
+.avatar-chip {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background-color: var(--bg-linen);
+  border: 1px solid var(--border-strong);
+  color: var(--ink-primary);
+  font-size: 10.5px;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.avatar-chip--sage {
+  background-color: var(--bg-paper);
+  border-color: var(--sage);
+  color: var(--forest);
+}
+
+.card__owner-meta {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.card__owner-name {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--ink-primary);
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.card__owner-sub {
+  font-size: 11.5px;
+  color: var(--ink-muted);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.verified-icon {
+  color: var(--forest);
+  flex-shrink: 0;
+}

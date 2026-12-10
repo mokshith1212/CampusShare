@@ -1,0 +1,60 @@
+:root {
+  /* Established CampusShare Palette */
+  --bg-canvas: #f7f5ef;
+  --bg-linen: #eeece3;
+  --bg-paper: #fffefa;
+  --bg-stone: #e7e4da;
+  --bg-ink: #252720;
+
+  /* Ink Hierarchy */
+  --ink-primary: #252720;
+  --ink-secondary: #4c4e44;
+  --ink-muted: #77776c;
+  --ink-on-dark: #f7f5ef;
+
+  /* Purposeful Accents */
+  --forest: #405b43;
+  --forest-hover: #324834;
+  --forest-tint: #eef2ec;
+  --forest-border: #ccd6ca;
+
+  --sage: #a8b49a;
+  --sage-dark: #4f634c;
+  --sage-tint: #f1f3ec;
+  --sage-border: #d5dccb;
+
+  --terracotta: #c77d59;
+  --terracotta-hover: #af6845;
+  --terracotta-tint: #f9efe9;
+  --terracotta-border: #e7c6b6;
+
+  /* Restrained Status Tokens */
+  --status-amber: #8a5724;
+  --status-amber-bg: #faf2e6;
+  --status-amber-border: #e6d0b2;
+
+  --status-danger: #943d36;
+  --status-danger-bg: #faeeec;
+  --status-danger-border: #e4c1bd;
+
+  /* Borders & Radii — Tactile, understated geometry */
+  --border-hairline: #e4e1d7;
+  --border-strong: #cfc9bb;
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 10px;
+
+  /* Minimal shadows reserved strictly for overlays */
+  --shadow-popover: 0 10px 26px -8px rgba(37, 39, 32, 0.14), 0 2px 6px -2px rgba(37, 39, 32, 0.06);
+  --shadow-modal: 0 22px 46px -14px rgba(37, 39, 32, 0.2), 0 4px 14px -4px rgba(37, 39, 32, 0.08);
+
+  /* Typography */
+  --font-serif: 'Lora', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Manrope', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Layout Rhythm */
+  --container-max: 1180px;
+  --gutter: clamp(18px, 3.4vw, 38px);
+  --ease-ui: cubic-bezier(0.22, 1, 0.36, 1);
+}

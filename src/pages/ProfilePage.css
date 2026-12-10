@@ -1,0 +1,126 @@
+.profile-page {
+  padding-top: clamp(26px, 3.6vw, 42px);
+}
+
+.profile-grid {
+  display: grid;
+  grid-template-columns: 0.88fr 1.15fr;
+  gap: 26px;
+  align-items: start;
+}
+
+.profile-community-aside {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.profile-identity-head {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.profile-big-avatar {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background-color: var(--forest);
+  color: var(--ink-on-dark);
+  font-size: 16px;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.profile-meta-sub {
+  font-size: 13.5px;
+  color: var(--ink-secondary);
+  margin-top: 2px;
+}
+
+.profile-facts {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  padding-block: 12px;
+  border-top: 1px solid var(--border-strong);
+  border-bottom: 1px solid var(--border-strong);
+  font-size: 13px;
+  color: var(--ink-primary);
+}
+
+.profile-facts div {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.profile-bio-preview {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--ink-secondary);
+}
+
+.profile-reviews-empty {
+  margin: 0;
+  font-size: 13px;
+  color: var(--ink-muted);
+}
+
+.profile-reviews-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.profile-form {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.profile-form__head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--border-hairline);
+}
+
+.profile-two-col {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+.profile-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  padding-top: 6px;
+}
+
+@media (max-width: 860px) {
+  .profile-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .profile-two-col {
+    grid-template-columns: 1fr;
+  }
+  .profile-actions {
+    flex-direction: column-reverse;
+  }
+  .profile-actions .btn {
+    width: 100%;
+  }
+}
